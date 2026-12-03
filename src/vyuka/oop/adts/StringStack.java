@@ -10,6 +10,10 @@ public class StringStack {
         freeIndex = 0;
 
     }
+    private void expandArray() {
+        String newPole = new String[(int) (data.length * 1.5)];
+
+    }
 
     // Operace pro přidání do zásobníku
     void push(String toAdd) {

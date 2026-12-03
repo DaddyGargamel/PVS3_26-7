@@ -54,6 +54,16 @@ class Item implements Comparable<Item>{
         @Override
         public int compare(Item o1, Item o2) {
             return Double.compare(o1.price, o2.price);
+
+        }
+
+    };
+
+
+    public static final Comparator<Item> BY_TTLVALUE = new Comparator<Item>() {
+        @Override
+        public int compare(Item o1, Item o2) {
+            return 0;
         }
     };
 
